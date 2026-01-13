@@ -1,0 +1,44 @@
+Project Report on Automated Banking Website using Agile
+Introduction:-
+
+An Automated Banking Website provides online banking services such as balance inquiry, fund transfer, and bill payments. Agile methodology ensures secure and efficient development.
+
+Objectives:-
+
+To automate banking operations
+
+To provide 24/7 online banking services
+
+To ensure data security
+
+To reduce manual workload
+
+Agile Methodology Used:-
+
+The system is developed using Agile sprints, with each sprint delivering features like login security, fund transfer, or account management.
+
+System Modules:-
+
+User Login and Authentication
+
+Account Management
+
+Fund Transfer
+
+Bill Payment
+
+Transaction History
+
+Advantages of Agile:-
+
+High security through continuous testing
+
+Faster delivery of banking features
+
+Easy updates and maintenance
+
+Improved customer trust
+
+Conclusion:-
+
+Agile methodology helps build a secure, reliable, and efficient automated banking system. It supports continuous enhancement and better customer services.
